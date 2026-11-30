@@ -9,15 +9,15 @@
 
 ## 1. Checklist
 
-- [ ] `node -v`, `npm -v`, `git --version` all show a version
-- [ ] Created project: `npm init playwright@latest` (JavaScript, tests folder, GitHub Actions: Yes, install browsers: Yes)
-- [ ] Ran example tests: `npx playwright test`
-- [ ] Opened the report: `npx playwright show-report`
-- [ ] Made a test fail on purpose, then fixed it
-- [ ] Wrote `tests/saucedemo.spec.js` (2 tests)
-- [ ] Ran it with `--headed` and watched the browser
-- [ ] Pushed to GitHub (repo: `playwright-learning`)
-- [ ] Wrote these notes
+- [x] `node -v`, `npm -v`, `git --version` all show a version
+- [x] Created project: `npm init playwright@latest` (JavaScript, tests folder, GitHub Actions: Yes, install browsers: Yes)
+- [x] Ran example tests: `npx playwright test`
+- [x] Opened the report: `npx playwright show-report`
+- [x] Made a test fail on purpose, then fixed it
+- [x] Wrote `tests/saucedemo.spec.js` (2 tests)
+- [x] Ran it with `--headed` and watched the browser
+- [x] Pushed to GitHub (repo: `playwright-learning`)
+- [x] Wrote these notes
 
 ---
 
