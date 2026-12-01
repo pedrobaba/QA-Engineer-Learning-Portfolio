@@ -11,4 +11,7 @@ test("valid login works", async ({ page }) => {
   await page.getByPlaceholder("Password").fill("secret_sauce");
   await page.getByRole("button", { name: "Login" }).click();
   await expect(page).toHaveURL(/inventory/);
+  await expect(page.getByText("Products")).toBeVisible();
+  await expect(page.locator(".title")).toHaveText("Products");
+  await expect(page.getByRole("button", { name: "Login" })).not.toBeVisible();
 });
