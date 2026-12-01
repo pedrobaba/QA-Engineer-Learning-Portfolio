@@ -1,6 +1,9 @@
-# 🚀 QA Engineering Learning Portfolio
+# QA Engineering Learning Portfolio
+---
 
-**Last Updated:** November  21, 2026
+**Last Updated:** December 1, 2026
+
+---
 
 Welcome to my Software Quality Assurance (QA) learning portfolio.
 
@@ -10,14 +13,16 @@ I am combining theory with practical testing exercises, documentation, API testi
 
 ---
 
-# # 📈 Current Progress
+# 📈 Current Progress
 
-**QA Engineering Roadmap:** Day 78/90
+**QA Engineering Roadmap:** Day 80/90
 
-**Current Topic:** Playwright setup
+**Current Topic:** Playwright Assertions
 **Status:** ✅ Completed
 
-**Next Topic:** Playwright Locators ---
+**Next Topic:** Playwright Test Execution
+
+---
 
 # 👨‍💻 About Me
 I'm Sogo Omolanbe, a Junior QA Engineer. I do crowdsourced testing on uTest and Test IO, and I'm now learning test automation with Playwright.
@@ -145,8 +150,8 @@ This roadmap is structured to progressively build my knowledge from QA fundament
 | 76 | QA Portfolio Project — Evidence & Documentation | ✅ |
 | 77 | Automation Testing Introduction | ✅ |
 | 78 | Playwright Setup | ✅ |
-| 79 | Playwright Locators | ⏳ |
-| 80 | Playwright Assertions | ⏳ |
+| 79 | Playwright Locators | ✅ |
+| 80 | Playwright Assertions | ✅ |
 | 81 | Playwright Test Execution | ⏳ |
 | 82 | Playwright Screenshots & Reports | ⏳ |
 | 83 | Automating Login | ⏳ |
