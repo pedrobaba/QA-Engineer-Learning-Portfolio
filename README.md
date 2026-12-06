@@ -1,7 +1,7 @@
 # QA Engineering Learning Portfolio
 ---
 
-**Last Updated:** December 1, 2026
+**Last Updated:** December 6, 2026
 
 ---
 
@@ -15,12 +15,12 @@ I am combining theory with practical testing exercises, documentation, API testi
 
 # 📈 Current Progress
 
-**QA Engineering Roadmap:** Day 80/90
+**QA Engineering Roadmap:** Day 82/90
 
-**Current Topic:** Playwright Assertions
+**Current Topic:** Playwright Screenshots & Reports
 **Status:** ✅ Completed
 
-**Next Topic:** Playwright Test Execution
+**Next Topic:** Automating Login
 
 ---
 
@@ -152,8 +152,8 @@ This roadmap is structured to progressively build my knowledge from QA fundament
 | 78 | Playwright Setup | ✅ |
 | 79 | Playwright Locators | ✅ |
 | 80 | Playwright Assertions | ✅ |
-| 81 | Playwright Test Execution | ⏳ |
-| 82 | Playwright Screenshots & Reports | ⏳ |
+| 81 | Playwright Test Execution | ✅ |
+| 82 | Playwright Screenshots & Reports | ✅ |
 | 83 | Automating Login | ⏳ |
 | 84 | Automating Search | ⏳ |
 | 85 | Automating Registration | ⏳ |
