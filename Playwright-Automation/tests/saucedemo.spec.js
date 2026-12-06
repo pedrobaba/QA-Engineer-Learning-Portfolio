@@ -14,4 +14,8 @@ test("valid login works", async ({ page }) => {
   await expect(page.getByText("Products")).toBeVisible();
   await expect(page.locator(".title")).toHaveText("Products");
   await expect(page.getByRole("button", { name: "Login" })).not.toBeVisible();
+  await page.screenshot({
+    path: "Evidence/saucedemo-products.png",
+    fullPage: true,
+  });
 });
